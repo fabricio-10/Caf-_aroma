@@ -1,0 +1,105 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    background-color: bisque;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/*cabeçalho*/
+header{
+    background-color: #b35c48;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    color: white;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-box{
+    width: 30px;
+    height: 30px;
+    background-color: #d6a28c;
+    border-radius: 4px;
+}
+
+nav ul{
+    display: flex;
+    gap: 25px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+/*Banner*/
+.banner{
+    position: relative;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 160px;
+    overflow: hidden;
+}
+
+.banner img{
+    width: 160px;
+    height: 200px;
+    border-radius: 10px;
+    display: block;
+}
+
+.banner-texto{
+    position: absolute;
+    top: 30%;
+    left: 40px;
+    color: white;
+    text-shadow: 0 2px 5px;
+    
+}
+
+/*Seção de produtos*/
+.produtos{
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.produtos h2{
+    color: bisque;
+    margin-bottom: 20px;
+}
+
+.galeria{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.produto{
+    flex: 1 1 30%;
+}
+
+.produto img{
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+
+
+
